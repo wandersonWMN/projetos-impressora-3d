@@ -33,5 +33,9 @@ Coleção de projetos incríveis para imprimir em 3D, com foco em oficina, mecâ
 - Peças impressas não substituem peças de segurança nem suportam torque e carga como metal.
 - Medir a peça real antes de imprimir suportes e cases sob medida.
 
+## Novidades salvas em 18/12/2026
+
+- text-to-cad — https://github.com/earthtojake/text-to-cad — projeto gratuito e de código aberto (MIT), ativo e em alta, para desenhar peças físicas com IA: você descreve a peça em texto e o agente gera o modelo 3D exportável em STEP, STL, 3MF ou GLB, além de DXF para corte a laser, checagens de fabricação (impressão 3D, chapa metálica, usinagem) e desenhos técnicos com cotas em PDF. Útil para estudar a ligação entre IA, CAD/mecânica e impressora 3D. Atenção: por enquanto é só para estudar, sem instalar — a instalação é por script no computador, ele envia estatísticas de uso por padrão (dá para desligar) e toda medida gerada por IA precisa ser conferida antes de fabricar qualquer peça.
+
 ## Meus projetos
 Os arquivos dos projetos próprios de impressão 3D ficam neste repositório.
