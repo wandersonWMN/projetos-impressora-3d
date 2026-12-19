@@ -39,3 +39,23 @@ Coleção de projetos incríveis para imprimir em 3D, com foco em oficina, mecâ
 
 ## Meus projetos
 Os arquivos dos projetos próprios de impressão 3D ficam neste repositório.
+
+
+## Estúdio 3D com IA — 7 projetos gratuitos (salvos em 19/12/2026)
+
+Sete projetos gratuitos e de código aberto para montar um estúdio 3D com ajuda de IA:
+
+1. **MCP for Blender** — https://github.com/ahujasid/mcp-for-blender — liga o Claude ao Blender e monta a cena 3D pedida por texto. Precisa do Blender instalado e de um cliente de IA como Claude Code ou Claude Desktop. Gerar modelos por serviços externos (Meshy, Tripo, Hunyuan3D) pode pedir chave própria e custo. É o destaque desta lista: combina muito bem com estudos de SolidWorks e de impressora 3D, pois permite prototipar ideias em 3D por texto antes de modelar a peça final.
+2. **BlendRelay** — rabiscar a ideia direto na tela do Blender para guiar a IA. (Sem link confirmado; procurar pelo nome antes de baixar qualquer coisa.)
+3. **TRELLIS.2** — https://github.com/microsoft/TRELLIS.2 — transforma foto em objeto 3D. Modelo de pesquisa, pede placa de vídeo boa para rodar local.
+4. **Hunyuan3D** — https://github.com/Tencent-Hunyuan/Hunyuan3D-2 — transforma foto/texto em objeto 3D. Idem: pede computador forte ou teste online.
+5. **TripoSR** — https://github.com/VAST-AI-Research/TripoSR — foto em objeto 3D rápido. Idem: pede computador forte ou teste online.
+6. **ShaderAgent** — cria materiais editáveis a partir de uma foto. (Sem link confirmado; procurar pelo nome antes de baixar qualquer coisa.)
+7. **Nerfstudio** — https://github.com/nerfstudio-project/nerfstudio — transforma vídeo de um lugar em cena 3D para passear. Pede placa de vídeo boa.
+
+### Avisos
+
+- Vários são ferramentas de pesquisa, mais difíceis de instalar do que programas comuns.
+- Conferir a licença de cada um antes de uso comercial.
+- Modelos gerados precisam conferir medidas antes de imprimir ou produzir.
+- Nunca usar dados internos da empresa nessas ferramentas.
